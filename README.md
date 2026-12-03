@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0739-daily-temperatures](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 | [1046-last-stone-weight](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1046-last-stone-weight/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [2540-minimum-common-value](https://github.com/LekhanDM/Lekhan-D-M/tree/main/2540-minimum-common-value/) | Easy |
@@ -204,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
+| [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -215,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
+| [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,10 +267,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
+| [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
+| [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 <!---LeetCode Topics End-->
