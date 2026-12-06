@@ -218,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +269,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -275,4 +277,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
