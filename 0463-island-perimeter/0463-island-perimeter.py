@@ -13,5 +13,4 @@ class Solution:
                             perimeter += 1
                         if c == len(grid[0])-1 or grid[r][c+1]==0:
                             perimeter +=1
-            return perimeter
-            
+            return perimeter            
