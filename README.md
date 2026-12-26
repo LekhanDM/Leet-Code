@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0002-add-two-numbers/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1046-last-stone-weight](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1046-last-stone-weight/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2540-minimum-common-value](https://github.com/LekhanDM/Lekhan-D-M/tree/main/2540-minimum-common-value/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -302,8 +304,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 <!---LeetCode Topics End-->
