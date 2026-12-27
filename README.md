@@ -304,11 +304,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
+| [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
+| [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
