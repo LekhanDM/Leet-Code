@@ -119,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0125-valid-palindrome/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0242-valid-anagram/) | Easy |
+| [0784-letter-case-permutation](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0784-letter-case-permutation/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,12 +306,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
 | [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
+| [0784-letter-case-permutation](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0784-letter-case-permutation/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
 | [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
+| [0784-letter-case-permutation](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0784-letter-case-permutation/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
