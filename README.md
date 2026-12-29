@@ -119,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0125-valid-palindrome/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0242-valid-anagram/) | Easy |
+| [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0784-letter-case-permutation](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0784-letter-case-permutation/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -259,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -267,6 +269,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
@@ -280,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
+| [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
@@ -305,6 +309,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
+| [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
 | [0784-letter-case-permutation](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0784-letter-case-permutation/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
