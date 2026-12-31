@@ -108,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -116,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0125-valid-palindrome/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0242-valid-anagram/) | Easy |
@@ -168,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0022-generate-parentheses/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -308,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0022-generate-parentheses/) | Medium |
 | [0078-subsets](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0078-subsets/) | Medium |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0401-binary-watch](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0401-binary-watch/) | Easy |
