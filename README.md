@@ -265,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -274,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -289,6 +291,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
@@ -297,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/LekhanDM/Lekhan-D-M/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
