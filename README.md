@@ -263,6 +263,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0100-same-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
@@ -273,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0100-same-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0965-univalued-binary-tree/) | Easy |
@@ -287,6 +289,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0100-same-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0257-binary-tree-paths](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0257-binary-tree-paths/) | Easy |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
@@ -297,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0100-same-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/LekhanDM/Lekhan-D-M/tree/main/0733-flood-fill/) | Easy |
